@@ -1,3 +1,8 @@
+import {
+  IconClockHour4,
+  IconMapPin,
+  IconPhone,
+} from '@tabler/icons-react'
 import BookingForm from '../../components/BookingForm/BookingForm.js'
 import './BookingPage.css'
 
@@ -12,30 +17,43 @@ function BookingPage() {
           </p>
         </div>
       </section>
+
       <section className="booking-section" aria-labelledby="booking-form-heading">
         <div className="booking-section-container">
           <div className="booking-section-info">
-            <h2 id="booking-form-heading" className="booking-section-title">Make a Reservation</h2>
+            <h2 id="booking-form-heading" className="booking-section-title">
+              Make a Reservation
+            </h2>
+
             <p className="booking-section-text">
-              Fill in the details below to book your table. We'll confirm your reservation promptly.
+              Fill in the details below to book your table. We&apos;ll confirm your reservation promptly.
             </p>
+
             <ul className="booking-details-list" role="list">
               <li className="booking-detail-item">
-                <span aria-hidden="true">⏰</span>
+                <span aria-hidden="true" className="booking-detail-icon">
+                  <IconClockHour4 size={20} stroke={1.8} />
+                </span>
                 <div>
                   <strong>Opening Hours</strong>
                   <p>Monday – Sunday: 5:00 PM – 10:00 PM</p>
                 </div>
               </li>
+
               <li className="booking-detail-item">
-                <span aria-hidden="true">📍</span>
+                <span aria-hidden="true" className="booking-detail-icon">
+                  <IconMapPin size={20} stroke={1.8} />
+                </span>
                 <div>
                   <strong>Location</strong>
                   <p>123 W Michigan Ave, Chicago, IL 60601</p>
                 </div>
               </li>
+
               <li className="booking-detail-item">
-                <span aria-hidden="true">📞</span>
+                <span aria-hidden="true" className="booking-detail-icon">
+                  <IconPhone size={20} stroke={1.8} />
+                </span>
                 <div>
                   <strong>Phone</strong>
                   <p>(312) 555-1234</p>
@@ -43,6 +61,7 @@ function BookingPage() {
               </li>
             </ul>
           </div>
+
           <BookingForm />
         </div>
       </section>

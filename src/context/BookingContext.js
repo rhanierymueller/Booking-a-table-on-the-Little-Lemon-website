@@ -19,7 +19,6 @@ function timesReducer(state, action) {
 }
 
 function initializeTimes() {
-  const today = new Date().toISOString().split('T')[0]
   if (typeof fetchAPI !== 'undefined') {
     return fetchAPI(new Date())
   }

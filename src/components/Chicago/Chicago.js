@@ -1,4 +1,6 @@
 import './Chicago.css'
+import chef from '../../assets/cheff.jpg'
+import restaurant from '../../assets/restaurant.jpg'
 
 function Chicago() {
   return (
@@ -14,14 +16,22 @@ function Chicago() {
             Today, Little Lemon is a celebrated landmark in the city. Our chefs continue to innovate while honoring the original recipes that made us famous. Every dish is crafted with locally sourced ingredients and cooked with the same love and dedication that Adrian and Mario brought on day one.
           </p>
         </div>
-        <div className="chicago-images" aria-hidden="true">
+
+        <div className="chicago-images">
           <div className="chicago-image chicago-image--main">
-            <span>👨‍🍳</span>
-            <p>Our Chefs</p>
+            <img
+              src={chef}
+              alt="Little Lemon chefs preparing food"
+              className="chicago-img"
+            />
           </div>
+
           <div className="chicago-image chicago-image--secondary">
-            <span>🏛️</span>
-            <p>Our Restaurant</p>
+            <img
+              src={restaurant}
+              alt="Interior of the Little Lemon restaurant"
+              className="chicago-img"
+            />
           </div>
         </div>
       </div>

@@ -1,35 +1,6 @@
 import './CustomersSay.css'
 
-const testimonials = [
-  {
-    id: 1,
-    name: 'Maria G.',
-    rating: 5,
-    review: 'Absolutely wonderful experience! The Greek salad was fresh and delicious. The service was impeccable and the atmosphere is warm and inviting.',
-    avatar: 'M',
-  },
-  {
-    id: 2,
-    name: 'James T.',
-    rating: 5,
-    review: 'Best Mediterranean food in Chicago. The lemon dessert is a must-try. Highly recommend this restaurant to anyone visiting the area.',
-    avatar: 'J',
-  },
-  {
-    id: 3,
-    name: 'Sofia P.',
-    rating: 4,
-    review: 'Great food and friendly staff. The bruschetta was amazing. Will definitely come back again. A gem in the heart of the city!',
-    avatar: 'S',
-  },
-  {
-    id: 4,
-    name: 'David L.',
-    rating: 5,
-    review: 'A truly memorable dining experience. The portions are generous and the flavors are authentic. Little Lemon never disappoints.',
-    avatar: 'D',
-  },
-]
+import { testimonials } from '../../data.js'
 
 function StarRating({ rating }) {
   return (

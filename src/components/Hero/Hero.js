@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import './Hero.css'
+import heroImage from '../../assets/littleLemon.jpg'
 
 function Hero() {
   return (
@@ -15,11 +16,13 @@ function Hero() {
             Reserve a Table
           </Link>
         </div>
-        <div className="hero-image-wrapper" aria-hidden="true">
-          <div className="hero-image-placeholder">
-            <span>🍋</span>
-            <p>Mediterranean Cuisine</p>
-          </div>
+
+        <div className="hero-image-wrapper">
+          <img
+            src={heroImage}
+            alt="Little Lemon Mediterranean cuisine"
+            className="hero-image"
+          />
         </div>
       </div>
     </section>

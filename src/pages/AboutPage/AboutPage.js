@@ -1,5 +1,9 @@
+import { Card, SimpleGrid, Text, Title, ThemeIcon } from '@mantine/core'
 import Chicago from '../../components/Chicago/Chicago.js'
 import './AboutPage.css'
+import { aboutValues } from '../../data.js'
+
+
 
 function AboutPage() {
   return (
@@ -12,33 +16,46 @@ function AboutPage() {
           </p>
         </div>
       </section>
+
       <Chicago />
+
       <section className="about-values" aria-labelledby="values-heading">
         <div className="about-values-container">
           <h2 id="values-heading" className="about-values-title">Our Values</h2>
-          <ul className="about-values-grid" role="list">
-            <li>
-              <article className="about-value-card">
-                <span className="about-value-icon" aria-hidden="true">🌿</span>
-                <h3>Fresh Ingredients</h3>
-                <p>We source locally grown, seasonal ingredients to ensure every dish bursts with natural flavor and goodness.</p>
-              </article>
-            </li>
-            <li>
-              <article className="about-value-card">
-                <span className="about-value-icon" aria-hidden="true">👨‍👩‍👧‍👦</span>
-                <h3>Family Spirit</h3>
-                <p>Rooted in family traditions, we treat every guest like a member of our extended family with warmth and care.</p>
-              </article>
-            </li>
-            <li>
-              <article className="about-value-card">
-                <span className="about-value-icon" aria-hidden="true">🍳</span>
-                <h3>Culinary Excellence</h3>
-                <p>Our chefs blend authentic Mediterranean techniques with modern creativity to deliver unforgettable dining experiences.</p>
-              </article>
-            </li>
-          </ul>
+
+          <SimpleGrid cols={{ base: 1, md: 3 }} spacing="xl">
+            {aboutValues.map((value) => {
+              const Icon = value.icon
+
+              return (
+                <Card
+                  key={value.title}
+                  shadow="sm"
+                  radius="xl"
+                  padding="xl"
+                  withBorder
+                  className="about-value-card-mantine"
+                >
+                  <ThemeIcon
+                    size={56}
+                    radius="xl"
+                    variant="light"
+                    className="about-value-theme-icon"
+                  >
+                    <Icon size={28} stroke={1.8} />
+                  </ThemeIcon>
+
+                  <Title order={3} mt="md" className="about-value-card-title">
+                    {value.title}
+                  </Title>
+
+                  <Text mt="sm" className="about-value-card-text">
+                    {value.description}
+                  </Text>
+                </Card>
+              )
+            })}
+          </SimpleGrid>
         </div>
       </section>
     </>
