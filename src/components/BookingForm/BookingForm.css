@@ -1,0 +1,92 @@
+.booking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 680px;
+  width: 100%;
+}
+
+.booking-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.booking-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.booking-form-label {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--color-dark);
+}
+
+.booking-form-label span {
+  color: var(--color-salmon);
+}
+
+.booking-form-input {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--color-dark);
+  background-color: var(--color-white);
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  width: 100%;
+  appearance: auto;
+}
+
+.booking-form-input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(73, 94, 87, 0.15);
+}
+
+.booking-form-input:disabled {
+  background-color: var(--color-light);
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.booking-form-submit {
+  background-color: var(--color-highlight);
+  color: var(--color-dark);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 1rem 2rem;
+  border-radius: 16px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  align-self: flex-start;
+  margin-top: 0.5rem;
+}
+
+.booking-form-submit:hover:not(:disabled) {
+  background-color: #e0b800;
+  transform: translateY(-2px);
+}
+
+.booking-form-submit:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+@media (max-width: 600px) {
+  .booking-form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-form-submit {
+    width: 100%;
+    text-align: center;
+  }
+}
