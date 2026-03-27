@@ -1,16 +1,28 @@
-# React + Vite
+# Little Lemon
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Little Lemon is a modern restaurant website built with React and Vite.  
+It showcases a Mediterranean restaurant experience with pages for browsing the menu, learning about the restaurant, making reservations, and ordering food online.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Responsive restaurant landing page
+- About page with restaurant story and values
+- Menu page with category filtering
+- Online ordering page
+- Table reservation page
+- Form validation with Yup
+- Reusable React components
+- Modern UI with Mantine and Tabler Icons
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- React Router DOM
+- Mantine
+- Tabler Icons
+- CSS
 
-## Expanding the ESLint configuration
+<img width="1498" height="856" alt="image" src="https://github.com/user-attachments/assets/71e969fc-ba04-4f48-8884-38edeed67951" />
+<img width="1491" height="857" alt="image" src="https://github.com/user-attachments/assets/0c7be3b9-76ac-4cc2-9d88-f224a2bfe368" />
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
