@@ -1,0 +1,59 @@
+:root {
+  --color-primary: #495E57;
+  --color-highlight: #F4CE14;
+  --color-salmon: #EE9972;
+  --color-peach: #FBDABB;
+  --color-light: #EDEFEE;
+  --color-dark: #333333;
+  --color-white: #FFFFFF;
+  --font-heading: 'Markazi Text', serif;
+  --font-body: 'Karla', sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-dark);
+  background-color: var(--color-white);
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  line-height: 1.2;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: var(--font-body);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+input, select, textarea {
+  font-family: var(--font-body);
+}
