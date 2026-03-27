@@ -1,0 +1,100 @@
+.chicago {
+  background-color: var(--color-white);
+  padding: 4rem 0;
+}
+
+.chicago-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.chicago-title {
+  font-family: var(--font-heading);
+  font-size: 3.5rem;
+  font-weight: 500;
+  color: var(--color-dark);
+  line-height: 1;
+  margin-bottom: 0.25rem;
+}
+
+.chicago-subtitle {
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  font-weight: 400;
+  color: var(--color-primary);
+  margin-bottom: 1.5rem;
+}
+
+.chicago-text {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.75;
+  margin-bottom: 1rem;
+}
+
+.chicago-text:last-child {
+  margin-bottom: 0;
+}
+
+.chicago-images {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto;
+  gap: 1rem;
+  position: relative;
+}
+
+.chicago-image {
+  background-color: var(--color-light);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border: 2px dashed var(--color-peach);
+  padding: 1.5rem;
+}
+
+.chicago-image span {
+  font-size: 3rem;
+}
+
+.chicago-image p {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  color: #777;
+}
+
+.chicago-image--main {
+  grid-column: 1 / 2;
+  grid-row: 1 / 3;
+  aspect-ratio: 3 / 4;
+}
+
+.chicago-image--secondary {
+  grid-column: 2 / 3;
+  grid-row: 1 / 3;
+  aspect-ratio: 3 / 4;
+}
+
+@media (max-width: 768px) {
+  .chicago-container {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .chicago-images {
+    display: none;
+  }
+
+  .chicago-title {
+    font-size: 2.5rem;
+  }
+}
